@@ -1,0 +1,82 @@
+/* Estilos do bloqueio. Prefixados e com !important porque competem com o CSS
+   da página hospedeira, que não sabe que estamos aqui. */
+
+#sossego-block-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  background: #0e1016 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 32px !important;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif !important;
+  color: #e8ebf5 !important;
+}
+
+#sossego-block-overlay .sossego-card {
+  max-width: 460px !important;
+  text-align: center !important;
+}
+
+#sossego-block-overlay .sossego-mark {
+  width: 12px !important;
+  height: 12px !important;
+  margin: 0 auto 26px !important;
+  border-radius: 50% !important;
+  background: #7c9cf5 !important;
+  box-shadow: 0 0 22px #7c9cf5 !important;
+}
+
+#sossego-block-overlay h1 {
+  margin: 0 0 10px !important;
+  font-size: 26px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  color: #e8ebf5 !important;
+}
+
+#sossego-block-overlay .sossego-reason {
+  margin: 0 0 22px !important;
+  font-size: 15px !important;
+  color: #9aa2bd !important;
+}
+
+#sossego-block-overlay .sossego-reminders {
+  margin: 0 0 22px !important;
+  padding: 16px 20px !important;
+  list-style: none !important;
+  text-align: left !important;
+  background: #161926 !important;
+  border: 1px solid #272c3d !important;
+  border-radius: 10px !important;
+}
+
+#sossego-block-overlay .sossego-reminders li {
+  margin: 0 0 8px !important;
+  font-size: 14px !important;
+  color: #e8ebf5 !important;
+}
+#sossego-block-overlay .sossego-reminders li:last-child { margin-bottom: 0 !important; }
+
+#sossego-block-overlay .sossego-suggestion {
+  margin: 0 0 32px !important;
+  font-size: 14px !important;
+  font-style: italic !important;
+  color: #6b7392 !important;
+}
+
+#sossego-block-overlay .sossego-foot {
+  margin: 0 !important;
+  font-size: 11px !important;
+  letter-spacing: 1.6px !important;
+  text-transform: uppercase !important;
+  color: #39405a !important;
+}
+
+/* Modo desfoque: a página continua ali, só ilegível. */
+html.sossego-blurred body {
+  filter: blur(14px) saturate(0.5) !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}

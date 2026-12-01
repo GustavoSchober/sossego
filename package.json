@@ -1,0 +1,48 @@
+{
+  "name": "sossego",
+  "productName": "Sossego",
+  "appId": "com.gustavoschober.sossego",
+  "version": "0.1.0",
+  "description": "Seu tempo de tela, nos seus termos — bloqueio de apps e sites, foco e frictions. 100% local.",
+  "author": "Gustavo Schober",
+  "license": "MIT",
+  "type": "module",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "electron-vite build",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.web.json && tsc --noEmit -p tsconfig.node.json",
+    "dist:linux": "npm run build && electron-builder --linux AppImage",
+    "ext:zip": "cd extension && zip -r ../out/sossego-extension.zip ."
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.1",
+    "@electron-toolkit/utils": "^4.0.0",
+    "classic-level": "^2.0.0",
+    "date-fns": "^4.1.0",
+    "dbus-next": "^0.10.2",
+    "lodash-es": "^4.17.21",
+    "lowdb": "^7.0.1",
+    "uuid": "^11.0.3",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "ws": "^8.18.0",
+    "x11": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/lodash-es": "^4.17.12",
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "electron": "^38.0.0",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^6.0.0",
+    "pinia": "^2.3.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "vue-tsc": "^2.1.10"
+  }
+}

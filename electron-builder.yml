@@ -1,0 +1,32 @@
+appId: com.gustavoschober.sossego
+productName: Sossego
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - out/**/*
+  - package.json
+
+# As listas de domínios e o ícone ficam fora do asar para poderem ser
+# atualizados sem reempacotar o app.
+extraResources:
+  - from: resources/domains-lists
+    to: domains-lists
+  - from: resources/icon.png
+    to: icon.png
+
+linux:
+  target: [AppImage]
+  category: Utility
+  icon: build/icon.png
+  desktop:
+    entry:
+      Name: Sossego
+      Comment: Seu tempo de tela, nos seus termos
+      Categories: Utility;Productivity;
+      StartupWMClass: sossego
+
+# koffi, classic-level e companhia trazem binários nativos: nunca no asar.
+asarUnpack:
+  - "**/*.node"
